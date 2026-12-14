@@ -1,0 +1,39 @@
+{
+  "pins": {
+    "brief": {
+      "needs": {
+        "cascade": "c5ee33b0084b96a9a9e1861d55c14a9bf040068310f43f2c37ecc90d4bbe3925"
+      },
+      "note": "2f488d80d50c9c7e152c29a0bc34121e304ead64ac1d47e1625ce1df34f5150a",
+      "refs": [
+        "ba122c2b71823839387d6b7d453fc135eda740118bd0a778bbd01c257a52597d",
+        "6eff8e281feee9f68321b668a509b675750f5302ab4e3bbb7384c6860a811d6b"
+      ]
+    },
+    "cascade": {
+      "needs": {
+        "scope": "edcbcd1010d12b2fd8602caadc404a2c18fe69ad28cc1fbad6f0a0fe6ea377c2"
+      },
+      "note": "16eabda4d0fadb2deaa47f7145f77be03962916856c131bbb6b3faa10a19b432",
+      "refs": [
+        "f4df734dbdd34182a4e1add8d9f5413c3c14fccf3334417669d0875443c5c413",
+        "4333db82762c2110f867a2d7381ad0173165e7b55d9e4337343bd046c64d6528"
+      ]
+    },
+    "install": {
+      "needs": {},
+      "note": "477915ced58b11588c670f511e20466e1605ed053edbf3871823be32739cb7c8",
+      "refs": [
+        "d3713cba928b658e23becc044885929615331a09a9490cb110c7e8118e2c6966"
+      ]
+    },
+    "scope": {
+      "needs": {},
+      "note": "c19bf4171bb16802e9fb19da5ef2ebc0f9a55204fe5d64ba87be28c746df05d3",
+      "refs": [
+        "b88ebe5cb6299cb8d2f77247fa648c59f6677e1141c0a74a5f176d02fcfa47da"
+      ]
+    }
+  },
+  "version": 1
+}

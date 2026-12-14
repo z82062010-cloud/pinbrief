@@ -1,0 +1,1 @@
+"""Scoped, evidence-bound handoffs."""

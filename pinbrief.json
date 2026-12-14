@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "install",
+      "scope": "main",
+      "text": "Pinbrief targets Python 3.12+ with no runtime dependencies. The console script calls pinbrief.cli:main.",
+      "refs": ["pyproject.toml"]
+    },
+    {
+      "id": "scope",
+      "scope": "main",
+      "text": "A note can depend only on other notes in its own scope. Cross-scope dependencies and cycles are invalid.",
+      "refs": ["pinbrief/project.py#py:ordered_notes"]
+    },
+    {
+      "id": "cascade",
+      "scope": "main",
+      "text": "Reviewing changed evidence does not approve downstream claims. Dependency fingerprints are recursive.",
+      "refs": ["pinbrief/project.py#py:Project._scan", "pinbrief/project.py#py:Project._evaluate"],
+      "needs": ["scope"]
+    },
+    {
+      "id": "brief",
+      "scope": "main",
+      "text": "Keep prerequisite groups intact when changing brief ranking. Run python -m unittest discover -s tests.",
+      "refs": ["pinbrief/project.py#py:Project.brief", "tests/test_pinbrief.py#py:Cases.test_dependency_group_does_not_split"],
+      "needs": ["cascade"]
+    }
+  ]
+}

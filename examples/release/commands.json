@@ -1,0 +1,4 @@
+{
+  "stable": { "test": "npm test", "build": "npm run build" },
+  "pilot": { "test": "npm run test:next" }
+}

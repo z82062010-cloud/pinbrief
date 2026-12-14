@@ -1,0 +1,34 @@
+{
+  "pins": {
+    "format": {
+      "needs": {},
+      "note": "999da98352e4db6899aaa5841b2c47449c79f0ea8e570ba3b2216c29bfbcf072",
+      "refs": [
+        "cb226c24875a96f5809caf5c6ada862ab7e05381d07b5afcb4dc53008af1fb55"
+      ]
+    },
+    "pilot-test": {
+      "needs": {},
+      "note": "17d5c382d3ff53b564dfd5b8ab8fa468b7f4074f5d82cd34fc7a77ef0397e710",
+      "refs": [
+        "c4a07843c946be25c464f761ce0933bf5f820a62891e034c7efc9ace13256b06"
+      ]
+    },
+    "release": {
+      "needs": {
+        "format": "36ad342da41a6ba1b07ddae647068d5257c0cb7167f8dacaf10bb806e06b8799",
+        "stable-test": "1c99a51c68ff2173a4836f95ad5fedeedda5e8635e19fd800e72a8712bebb43c"
+      },
+      "note": "6183b71724afdb840218d8f30788ed1627db13a79ec4171c9e43382abb4fac09",
+      "refs": []
+    },
+    "stable-test": {
+      "needs": {},
+      "note": "309d45dc24facac058a869ad053124547f4c0938830a7f9623da473b91c72b1d",
+      "refs": [
+        "58bb6064e8f8a246b1252f5a3af9e3db3ff3a77f0db7ebea0a4de66af0b5aa92"
+      ]
+    }
+  },
+  "version": 1
+}

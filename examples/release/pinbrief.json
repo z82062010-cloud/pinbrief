@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "stable-test",
+      "scope": "stable",
+      "text": "Run npm test before reviewing a stable change.",
+      "refs": ["commands.json#/stable/test"]
+    },
+    {
+      "id": "format",
+      "scope": "stable",
+      "text": "The stable exporter returns CSV. 正式版导出 CSV。",
+      "refs": ["exporter.py#py:export_format"]
+    },
+    {
+      "id": "release",
+      "scope": "stable",
+      "text": "Use the stable test suite to validate the CSV release.",
+      "refs": [],
+      "needs": ["stable-test", "format"]
+    },
+    {
+      "id": "pilot-test",
+      "scope": "pilot",
+      "text": "Use npm run test:next for the pilot only.",
+      "refs": ["commands.json#/pilot/test"]
+    }
+  ]
+}
